@@ -15,7 +15,7 @@ Create a `.env` file in the root directory:
 ```bash
 DATABASE_URL="file:./dev.db"
 NEXTAUTH_URL="http://localhost:3000"
-NEXTAUTH_SECRET="your-secret-key-here"
+NEXTAUTH_SECRET="LmWUNMWWUAq+fDCNRpbCA15bW3YtB+IR+yK2qkHSiec="
 ```
 
 **Important:** Generate a secure random secret for `NEXTAUTH_SECRET`. You can use:
@@ -39,7 +39,6 @@ This will:
 ```bash
 npm run dev
 ```
-
 The application will be available at [http://localhost:3000](http://localhost:3000)
 
 ## Step 5: Create Your First Account
